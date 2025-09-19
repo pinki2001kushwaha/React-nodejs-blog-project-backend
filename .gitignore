@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Nodemon config
+nodemon.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Uploads (अगर images/videos को push नहीं करना है)
+uploads/
+
+# System files
+.DS_Store
+Thumbs.db
